@@ -34,3 +34,6 @@ Before the Age of Life, the world was empty of all but shadow, light, and stone.
 - 5 y - Arks recoup enough to begin terraforming.
 - 20 y - The first domes are constructed to stage the biosphere and provide housing for Elves. The external environment is still the lifeless lands
 - 1000 y - Approximately when the campaigns take place
+
+# Map
+![](https://github.com/OliviaMGiles/Shoal/blob/main/WorldMap.png)
