@@ -1,7 +1,5 @@
-Ark = Restrained Enthusiasm, Spirit = Aeoa 
-# The Ark
-
+# The Ark, Restrained Enthusiasm
 One Ark landed in the South Pole of the planet and has seeded life there that grows in half-year increments, dying or sleeping during the dark months. Spirits are sparse at the poles, as there is not as much energy to be found, but those that do exist are slower but fiercer and more prone to tear the energy out of any source they come across. The Ark responded by making the life from its oasis more spiritually sneaky, sturdier, or strong enough to overpower the would-be spiritual predators. The people from this Ark are “selkies” and “yetis” in their summer and winter forms respectively. When venturing to warmer environments, selkies tend to stay in selkie form.
 
-# The Spirit
+# The Spirit, Aeoa
 Aeoa the Two-Faced established its domain at the south pole, a place of extremes of summer bounty and winter destitution. It's children are the selkies, a generous cooperative people when the going is good, but when resources are scarce, they transform into ferocious yetis, beasts dedicated to their own selfish survival. This duality is not a puzzle to the selkies: in each form the goal remains victory, it is the situation that determines the best strategy. 
