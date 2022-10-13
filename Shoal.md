@@ -31,6 +31,37 @@ Before the Age of Life, the world was empty of all but shadow, light, and stone.
 - **Humans:** mostly boring baseline, tend to be magic-less as their generator Ark eats all spirits in the area.
     - Sorcerers are almost a subspecies. Humans who leave the Domain of Euik deliberately contract and cultivate spirits to give them protection and power that the other Ark-spun peoples already had woven into them. Sorcerer contracts can be inherited, thus bloodlines are born.
 
+# State of Technology
+The social construct of science is hard to do, as it is difficult to keep accurate long-term records clear from the corrupting influence of spirits. But the idea of empirically testing hypotheses to get accurate information about the world is practically universal, because everyone knows that old information gets stale. 
+- Lorekeepers are obligated by oath to learn, test, and share knowlege with any who want it.
+Education is done primarily through teacher-apprentice relationships, with some elementary classroom education. 
+
+Germ theory is widely known, though common folk are fuzzy on the details. This leads to cleanliness rituals around food, body fluids, water, and written records. 
+- (There is religious controversy on whether selective breeding is heresy or not. The gods' stance, if asked, is "do whatever you want, just don't mess up my ecosystem.")
+"Memetics" are widely known, more so than genetics in most circles that deal with spirits and magic. 
+Knowledge of genetics and evolution is obfuscated by the fact that the arks clearly make life ex nilho.
+
+Elven tech is kept artificially low because spirits infest anything automated. (What about the spirit dead-zone around Enterprise? The great spirit itself take over anything that computes?)
+- **Limited by energy:** there aren't fossil fuel deposits. Water and wind mills are less efficient because the spirits in the water and wind don't want to give up their energy. Mechanical systems have to deal with spirit friction from spirits eating a portion of energy each time energy is transferred.
+	- Man and animal power is the most common kind of power. Spirits can do work too, but must be cajoled into spending energy with a larger diet of energy input. 
+		- "Praying" to spirits gives them energy, directly taken from your calories. 
+- **Limited Information storage:** books don't have immune systems, and spirits are hungry. One book will probably be safe… for a few decades. A library is susceptible to getting infected, and the spirit infection spreading to the entire collection. 
+	- It is possible to protect against spirit corruption by keeping the book (or other media) in the cold and dark and limiting access. Keeping multiple copies in multiple locations can help with information recovery when a copy does get infected. Another protection is to hire a spirit to guard the books from infection, this is used to protect large repositories.
+	- Because written information can’t be trusted, there’s a barrier to advanced financial technology, hampering the economy.
+	- Bards play an important role in information markets because weaving information into art and stories protects against spirit infection by i.e. providing rhyming parity.
+
+# Pre-crash culture
+The arks contained a mix of animate people and people in stasis, but there wasn’t much room for everyone to be awake at once, so people would take turns being in stasis, or go into stasis to skip over the boring parts of the voyage. There were also real-time history sim games, where often the pro strat was to sleep away the boring time and wake up when something interesting is happening in the game.
+Wider Earth diaspora is mostly post-scarcity and quite hedonistic. Notoriety is one of the few true scarcities, and so status games abound.
+Arkers tend to be more minimalist, pursue curiosity, care more about the objective level, and be greater risk-takers than their sedentary peers… but are still quite a bit more explicitly hedonistic and status-savvy than current earth culture.
+Common to display moods and messages with animatronic hair.
+Use honorifics such as 
+- “-la” for friends/peers
+- “-ole” for higher status, older, experts, strangers
+- “-let” for lower status, kids
+- “-sen” for superiors
+Common to give nicknames. Elves live for thousands of years, so they usually have a long official birth name and then take on other names as they go through life.
+
 # Timeline
 
 - -500 y - Ark fleet embarks on FTL voyage with the intention of splitting up to different systems once they are within a few lightyears of their destinations
