@@ -1,8 +1,5 @@
-# The Ark
-Ark = Dare Flighty Things, Spirit = Pa'auo 
-The first one that crashed impacted hard. It created a huge crater and an explosion that overcharged the energy-consuming spirits that survived the impact. The Ark's AI was eaten by the spirit that survived the blast. The resulting entity guards its crater lair, trying to reconstruct the utterly destroyed Ark out of whatever spirits or creatures wander too close. The entity itself lost its physicality so it moves lesser spirits and creatures to make them do the building. Pieces of the Ark flew apart while entering the atmosphere, scattering modules across the landscape as smaller dungeons to delve. The sub-dungeons are each trying to stabilize on their own and then grow/move back to the main Ark
-- Spirits revere Pa'auo as the one who brought great treasure from the stars. Arkfolk see the spirit as literally Satan.
-- Pa'auo’s goal is to bring down the last Ark in orbit
+# The Ark, Periwinkle Stippler
+One crashed into the ocean, but remained intact enough that its biological cargo was able to survive. The entity of AI/Spirit churns out life - both ocean life and amphibious life meant to crawl from the sea and live on land and sky. Many creatures have an imperative to consume and return to the fallen Ark to provide it with raw materials for its next generations. It has also created amphibious "merfolk" that revere it as a god, actively spreading its seeds and bring it resources.
 
-# The Spirit
-Before the other gods, there is the evil god Pa'auo the Disrupter. It's temple shattered when the gods first arrived, scattering all across the world, driving it mad. It wants to gather the pieces of itself and/or scatter the temples of the other gods and all the things those gods have made.
+# The Spirit, Oaoaot
+Oaoaot The Fertilizer wanders the ocean, sewing and reaping the waters, sky and shores in waves. It's children, the merfolk, are fiercely loyal to it, and work to enable Oaoaot's waves to crash over everything and drag the land's riches back with the undertow.
