@@ -1,6 +1,6 @@
-# The Ark
 Ark =  Boldly Follow, Spirit = Quod 
 
+# The Ark
 One crashed on land at on oblique angle, carving a long deep canyon before being embedded in rock. The life that this corrupted Ark spawns is more entwined with the spirits that can thread through the crust. It's spawn is chemoivorous and spiritivorous, and networked: slow and steady creeps it's mycelium. The hardy plants and animals seen on the surface are just the tip of the iceberg. “Dwarves” come from here and have an affinity to the spirits and networks close to their homeland. 
 
 # The Spirit
