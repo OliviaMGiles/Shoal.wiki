@@ -10,7 +10,7 @@ Before the Age of Life, the world was empty of all but shadow, light, and stone.
 
 - [Dare Flighty Things, Pa'auo](https://github.com/OliviaMGiles/Shoal/wiki/Dare-Flighty-Things,-Pa'auo)
 - [Periwinkle Stippler, Oaoaot]()
-- [Boldly Follow, Quad]()
+- [Boldly Follow, Quad](https://github.com/OliviaMGiles/Shoal/wiki/Boldly-Follow,-Quad)
 - [Restrained Enthusiasm, Aeoa]()
 - [Angsty Gaiasdotter, Tiaoait]()
 - [Enterprise Encore, Euik]()
