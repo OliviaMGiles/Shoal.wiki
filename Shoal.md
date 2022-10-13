@@ -12,9 +12,9 @@ Before the Age of Life, the world was empty of all but shadow, light, and stone.
 - [Periwinkle Stippler, Oaoaot](https://github.com/OliviaMGiles/Shoal/wiki/Periwinkle-Stippler,-Oaoaot)
 - [Boldly Follow, Quad](https://github.com/OliviaMGiles/Shoal/wiki/Boldly-Follow,-Quad)
 - [Restrained Enthusiasm, Aeoa](https://github.com/OliviaMGiles/Shoal/wiki/Restrained-Enthusiasm,-Aeoa)
-- [Angsty Gaiasdotter, Tiaoait]()
-- [Enterprise Encore, Euik]()
-- [Debutante Sparess]()
+- [Angsty Gaiasdotter, Tiaoait](https://github.com/OliviaMGiles/Shoal/wiki/Angsty-Gaiasdotter,-Tiaoait)
+- [Enterprise Encore, Euik](https://github.com/OliviaMGiles/Shoal/wiki/Enterprise-Encore,-Euik)
+- [Debutante Sparess](https://github.com/OliviaMGiles/Shoal/wiki/Debutante-Sparess)
 
 # The Peoples
 
