@@ -1,0 +1,12 @@
+These are some of the works that inspired elements of this setting. This is, of course, not a _complete_ list, as I don't think it is possible to trace back every little thread of thought back to its source. 
+
+
+* [Set in Stone](https://setinstonestory.wordpress.com/2015/01/25/chapter-01/) by Farmerbob1 - A colony world operates with stone-age technology because exposed metal gets eaten away. The mix of low tech and high tech was a major inspiration for Shoal
+
+* [Onward to Providence](https://forums.spacebattles.com/threads/onward-to-providence-alien-trucker-with-goldfish-stowaways-original-fiction.616857/#post-44328315) by Nighzmarquls - symbiotic spirit organisms, wonderfully alien (and adorable) characters
+
+* [Marriage And Monsters - An Eschatological Romance](https://archiveofourown.org/works/18738010/chapters/44446768) by Saraspariller - the infomorphs and their ecology was a big influence on Shoal's spirit ecology
+
+* [The Culture Series](https://www.goodreads.com/series/49118-culture) by Iain M. Banks - Postscarcity space society with ships run by AI Minds and a high standard of living for Culture citizens. Star elven pre-crash culture would be similar to a less technologically advanced Culture.
+
+* [To the Stars](https://archiveofourown.org/works/777002/chapters/1461984) by Hieronym - Magical girls in space! Another reference for what star elven pre-crash culture and AIs could have looked like
