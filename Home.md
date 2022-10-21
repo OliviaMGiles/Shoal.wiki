@@ -74,5 +74,7 @@ Common to give nicknames. Elves live for thousands of years, so they usually hav
 - 500 y - The domains around most Arks is habitable enough that domes aren't needed any more. Travel and trade become feasible. The very first sorcerers figure out how to intentionally contract spirits.
 - 1000 y - Approximately when the campaigns take place. The general culture is one of adventure, exploration, and expansion.
 
+A [Microscope RPG](https://www.lamemage.com/microscope/) game is currently in [progress](https://docs.google.com/document/d/1y30rH_oR9JWiJP1REtopK7Jbh13-BR7KPg9ywFHQ5XI/edit?usp=sharing) to detail the timeline. 
+
 # Map
 ![](https://github.com/OliviaMGiles/Shoal/blob/main/WorldMap.png)
