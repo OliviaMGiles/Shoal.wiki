@@ -1,5 +1,6 @@
 These are some of the works that inspired elements of this setting. This is, of course, not a _complete_ list, as I don't think it is possible to trace back every little thread of thought back to its source. 
 
+* [The Goddess of Everything Else](https://www.slatestarcodexabridged.com/The-Goddess-Of-Everything-Else) by Scott Alexander - A myth that captures the vibe the particular way that good/cooperation triumphs over evil/selfishness. Good is a corruption of evil.
 
 * [Set in Stone](https://setinstonestory.wordpress.com/2015/01/25/chapter-01/) by Farmerbob1 - A colony world operates with stone-age technology because exposed metal gets eaten away. The mix of low tech and high tech was a major inspiration for Shoal
 
