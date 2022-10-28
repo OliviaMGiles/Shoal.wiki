@@ -65,6 +65,8 @@ Use honorifics such as
 - “-sen” for superiors
 Common to give nicknames. Elves live for thousands of years, so they usually have a long official birth name and then take on other names as they go through life.
 
+Because pre-crash culture was post resource scarcity, one of the most valuable things elves have is their word and reputation. When an elv says they will do a thing, they will do the thing. 
+
 # Timeline
 
 - -500 y - Ark fleet embarks on FTL voyage with the intention of splitting up to different systems once they are within a few lightyears of their destinations
