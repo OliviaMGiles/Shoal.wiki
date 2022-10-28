@@ -2,7 +2,9 @@ Welcome to the Shoal wiki!
 This is the public documentation of my worldbuilding project.
 
 # Theme
-> Almost no one is evil. Almost everything is broken.
+> ### "Almost no one is evil. Almost everything is broken."
+>
+> -- Jaibot
 
 # The Planet
 
