@@ -1,6 +1,9 @@
 Welcome to the Shoal wiki!
 This is the public documentation of my worldbuilding project.
 
+# Theme
+> Almost no one is evil. Almost everything is broken.
+
 # The Planet
 
 Shoal once was solely populated by [spirits](/C:/Users/Olivia/AppData/Local/Programs/Joplin/resources/app.asar/%5BSpirits%5D%28:/6812ed74c38442c4a523f125fd13e19b%29 "%5BSpirits%5D(:/6812ed74c38442c4a523f125fd13e19b)"), ephemeral creatures made of arrangements of patterns that can eat and trade energy and information. Spirits can drink up sunlight, heat, sound, kinetic energy etc. as well as information like patterns for the bodies of other spirits. About 1000 years ago a fleet of Earth Ark ships got close to Shoal and got distracted by the lures of spirits. The fleet crashed into the planet as the spirits infected the Ark ship AIs. But the new AI/spirits kept some of their directives, beginning to terraform and populating the surrounding areas with plants, creatures, and people. However with the AI‘s compromised and their data corrupted, the crew/cryopreserved passengers couldn’t reform a technological civilization, so they reverted to agricultural tribes, gradually advancing to a roughly medieval tech level.
