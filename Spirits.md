@@ -47,6 +47,6 @@ The latest theory is that spirits are made out of resonating patterns that shape
 
 # Names
 
-- Spirit names are all &lt; _, t, d, k, q, p&gt; &lt;vowel&gt;* &lt; _,t, d, k, q, p&gt;
+Spirit names are approximations of the signature sounds they make. Names are of the form &lt; _, t, d, k, q, p&gt; &lt;vowel&gt;* &lt; _,t, d, k, q, p&gt; 
 
 Examples: Paauo, Oaoaot, Quad, Aeoa, Tiaoait, Euik, Keiaid, Quiaeo, Duoiaut, Oaoui, Toeu
