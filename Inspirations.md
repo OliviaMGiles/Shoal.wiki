@@ -4,7 +4,7 @@ These are some of the works that inspired elements of this setting. This is, of 
 
 * [Set in Stone](https://setinstonestory.wordpress.com/2015/01/25/chapter-01/) by Farmerbob1 - A colony world operates with stone-age technology because exposed metal gets eaten away. The mix of low tech and high tech was a major inspiration for Shoal
 
-* [Onward to Providence](https://forums.spacebattles.com/threads/onward-to-providence-alien-trucker-with-goldfish-stowaways-original-fiction.616857/#post-44328315) by Nighzmarquls - symbiotic spirit organisms, wonderfully alien (and adorable) characters
+* [Onward to Providence](https://forums.spacebattles.com/threads/onward-to-providence-alien-trucker-with-goldfish-stowaways-original-fiction.616857/#post-44328315) by Nighzmarquls - symbiotic spirit organisms, wonderfully alien (and adorable) characters. Shoal spirits are cribbed heavily from OtP’s spirits.
 
 * [Marriage And Monsters - An Eschatological Romance](https://archiveofourown.org/works/18738010/chapters/44446768) by Saraspariller - the infomorphs and their ecology was a big influence on Shoal's spirit ecology
 
