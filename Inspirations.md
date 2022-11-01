@@ -1,4 +1,4 @@
-These are some of the works that inspired elements of this setting. This is, of course, not a _complete_ list, as I don't think it is possible to trace back every little thread of thought back to its source. 
+They say your perceived creativity as a writer is directly proportional to the obscurity of your sources. Well… I’d rather show my work and give reading recommendations than boost my ego, so here are some of the works that inspired elements of this setting. 
 
 * [The Goddess of Everything Else](https://www.slatestarcodexabridged.com/The-Goddess-Of-Everything-Else) by Scott Alexander - A myth that captures the vibe and theme I am aiming for with Shoal. The particular way that good/cooperation triumphs over evil/selfishness. Good is a corruption of evil.
 
