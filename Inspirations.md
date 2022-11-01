@@ -11,3 +11,5 @@ These are some of the works that inspired elements of this setting. This is, of 
 * [The Culture Series](https://www.goodreads.com/series/49118-culture) by Iain M. Banks - Postscarcity space society with ships run by AI Minds and a high standard of living for Culture citizens. Star elven pre-crash culture would be similar to a less technologically advanced Culture.
 
 * [To the Stars](https://archiveofourown.org/works/777002/chapters/1461984) by Hieronym - Magical girls in space! Another reference for what star elven pre-crash culture and AIs could have looked like
+
+* [The Worthing Saga](https://en.m.wikipedia.org/wiki/The_Worthing_Saga) by Orson Scot Card - I read this years and years ago, but the causal and frequent use of cryo sleep and settling a new world with baby-like adult colonists who have had all their previous knowledge and memories destroyed stuck with me.
