@@ -1,2 +1,0 @@
-# The Ark, Debutante Sparess 
-One is still in orbit, seen as a small, bright, fast moon. The Ark is slumbering, locked down to fend off attacks from spirits hoping to merge to prevent itself from wanting to crash down onto the planet as well. It is in cold war/antagonistic information gathering mode in an attempt to combat the spirits and warn the rest of Earth-originating civilization. She will occasionally send a drop ship to fact-find/fight against the spirits, though she has no contact with individuals on the surface.
