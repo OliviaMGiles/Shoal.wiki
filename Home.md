@@ -15,14 +15,11 @@ Shoal once was solely populated by [spirits](/C:/Users/Olivia/AppData/Local/Prog
 Before the Age of Life, the world was empty of all but shadow, light, and stone. And so the world called out to the stars and the gods answered. The temples of the gods fell upon the world and brought with them the seeds of Life. Each god gives its children to the world and the world gives its self to the children. ("And thus it is the children's place to give themselves to the gods." -clerics) The first peoples were the Elves, who's ancestors built the bodies of the gods and were tasked with their keeping. ("And it is the Elves' place to guide the other peoples." -Elves who want power.)
 
 # The Arks
+[The Arks](https://github.com/OliviaMGiles/Shoal/wiki/Arks)
 
-- [Dare Flighty Things, Pa'auo](https://github.com/OliviaMGiles/Shoal/wiki/Dare-Flighty-Things,-Pa'auo)
-- [Periwinkle Stippler, Oaoaot](https://github.com/OliviaMGiles/Shoal/wiki/Periwinkle-Stippler,-Oaoaot)
-- [Boldly Follow, Quad](https://github.com/OliviaMGiles/Shoal/wiki/Boldly-Follow,-Quad)
-- [Restrained Enthusiasm, Aeoa](https://github.com/OliviaMGiles/Shoal/wiki/Restrained-Enthusiasm,-Aeoa)
-- [Angsty Gaiasdotter, Tiaoait](https://github.com/OliviaMGiles/Shoal/wiki/Angsty-Gaiasdotter,-Tiaoait)
-- [Enterprise Encore, Euik](https://github.com/OliviaMGiles/Shoal/wiki/Enterprise-Encore,-Euik)
-- [Debutante Sparess](https://github.com/OliviaMGiles/Shoal/wiki/Debutante-Sparess)
+7 Ark ships left as a fleet, clustering together for the bulk of their voyage for the efficiency of their FTL drive. The original plan was for the fleet to travel together for most of the journey and then split to travel each to their own destination solar system for the last dozen light years. During the FTL transit, the Arks split their computational tasks into specializations.
+
+However, the spirits of Shoal distracted the fleet and caused them all to come to one planet before they had time to reorganize their specializations.
 
 # The Peoples
 
